@@ -17,6 +17,7 @@ import {
   fetchSatellites,
   getFallbackSatelliteDataset,
 } from './services/satelliteService'
+import { Analytics } from '@vercel/analytics/react'
 
 const ISS_NORAD_ID = 25544
 
@@ -191,6 +192,7 @@ export function App() {
           isSceneReady={isSceneReady}
         />
       )}
+      <Analytics />
     </main>
   )
 }
